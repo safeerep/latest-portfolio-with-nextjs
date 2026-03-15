@@ -1,6 +1,7 @@
 import AboutMe from "./AboutMe";
 import Banner from "./Banner";
 import Contact from "./Contact";
+import ExperienceSection from "./ExperienceSection";
 import Footer from "./Footer";
 import MyForm from "./MyForm";
 import Navbar from "./Navbar";
@@ -14,6 +15,7 @@ export {
     AboutMe,
     Banner,
     Contact,
+    ExperienceSection,
     Footer,
     MyForm,
     Navbar,

@@ -1,19 +1,41 @@
+// BASICS
 export const NAME = "SAFEER MON EP";
 export const EMAIL = "safeerep77@gmail.com";
-export const ROLE = "FULL STACK ENGINEER";
+export const ROLE = "SOFTWARE ENGINEER";
 export const GITHUB_PROFILE = "https://github.com/safeerep";
 export const LINKEDIN_PROFILE = "https://www.linkedin.com/in/safeer-ep/";
 export const INSTAGRAM_PROFILE = "https://www.instagram.com/safeer_ep";
 export const FORM_ACTION =
   "https://script.google.com/macros/s/AKfycbxSneugaxgUUhKO0ZKqekwqJCT0l3-h-jtDmjpb1PlKSbWEHacb-Nxw4sOelgSMNYSi/exec";
 export const SHORT_DESCRIPTION =
-  "Innovative Full Stack Engineer, expertly weaving MongoDB, Express.js, React.js, and Node.js to architect cutting-edge web applications. A dynamic problem solver with a commitment to crafting efficient, user-centric solutions.";
+  "Full-stack Software Engineer experienced in building scalable web applications using MERN and Python FastAPI. Skilled in designing high-performance APIs, scalable architectures, and efficient user interfaces for modern web platforms.";
+export const GET_TO_KNOW_INTRO =
+  "I'm a Full Stack Developer specializing in MERN and Python FastAPI, building scalable and efficient web applications. Explore my projects below to see some of my work.";
 export const WELCOME_TO_CONNECT_MESSAGE =
   "Feel free to Contact me by submitting the form below and I will get back to you as soon as possible";
 export const READY_TO_CONNECT_MESSAGE =
   "I am open to Job opportunities where I can contribute, learn and grow. If you have a good opportunity that matches my skills and experience then do not hesitate to contact me.";
 export const SHORT_EXPLANATION_ABOUT_PROJECT =
   "Explore a collection of projects I initiated from the ground up, each undertaken with the purpose of learning and skill development.";
+
+// PROFESSIONAL JOURNEY
+export const EXPERIENCE = [
+  {
+    company: "Smarter.codes",
+    companyUrl: "https://smarter.codes",
+    role: "Software Engineer",
+    duration: "May 2024 - Present",
+    description: [
+      "Leading development of an AI-powered semantic search platform that interprets user intent and delivers context-aware results.",
+      "Building backend services with Python FastAPI and implementing microservice communication.",
+      "Developing responsive UI workflows using React, Next.js, Redux, Material UI, and Tailwind CSS.",
+      "Designing scalable microservice architecture to support high-traffic systems.",
+      "Managing deployment pipelines using Docker, Traefik, and Bitbucket Pipelines.",
+      "Deploying and maintaining services across AWS and GCP cloud infrastructure.",
+      "Collaborating in Agile teams using Git and Jira."
+    ]
+  },
+];
 
 // SKILLS
 export const SKILLS = [
