@@ -5,6 +5,7 @@ import {
   AboutMe,
   Banner,
   Contact,
+  ExperienceSection,
   Footer,
   Navbar,
   OngoingProject,
@@ -22,6 +23,7 @@ export default function Home() {
         <Banner darkModeOn={darkMode} />
         <Services />
         <AboutMe />
+        <ExperienceSection />
         <ProjectSession />
         {/* <OngoingProject /> */}
         <Contact />
